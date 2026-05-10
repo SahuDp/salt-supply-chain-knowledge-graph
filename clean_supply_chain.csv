@@ -1,0 +1,101 @@
+Product_Category,Customer_Country,Distributor,Market,Warehouse_City,Destination_Country,Shipping_Mode,Delivery_Status
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Bekasi,Indonesia,Standard Class,Advance shipping
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Bikaner,India,Standard Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Bikaner,India,Standard Class,Shipping on time
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Townsville,Australia,Standard Class,Advance shipping
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Townsville,Australia,Standard Class,Advance shipping
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Toowoomba,Australia,Standard Class,Shipping canceled
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Guangzhou,China,First Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Guangzhou,China,First Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Guangzhou,China,Second Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Tokio,Japón,Second Class,Shipping canceled
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Manado,Indonesia,Second Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Sangli,India,First Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Sangli,India,First Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Seúl,Corea del Sur,Second Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Jabalpur,India,First Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Jabalpur,India,First Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Jabalpur,India,Same Day,Shipping on time
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Jabalpur,India,Standard Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Geelong,Australia,Second Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Geelong,Australia,Second Class,Shipping canceled
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Brisbane,Australia,Second Class,Shipping canceled
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Mandurah,Australia,Second Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Mandurah,Australia,Second Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Guilin,China,Standard Class,Shipping on time
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Guilin,China,Standard Class,Advance shipping
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Guilin,China,Standard Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Delhi,India,Standard Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Delhi,India,Standard Class,Shipping on time
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Suzhou,China,First Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Singapur,Singapur,First Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Hubli,India,First Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Wollongong,Australia,First Class,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Wollongong,Australia,Same Day,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Wollongong,Australia,Same Day,Shipping canceled
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Singapur,Singapur,Same Day,Late delivery
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Singapur,Singapur,Same Day,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Medan,Indonesia,Standard Class,Shipping on time
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Medan,Indonesia,Standard Class,Advance shipping
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Canberra,Australia,Standard Class,Advance shipping
+Sporting Goods,Puerto Rico,Fitness,Pacific Asia,Bangalore,India,Standard Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Bangalore,India,Second Class,Late delivery
+Sporting Goods,EE. UU.,Fitness,Pacific Asia,Yiwu,China,Standard Class,Shipping on time
+Cleats,Puerto Rico,Apparel,Pacific Asia,Mirzapur,India,Second Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,Pacific Asia,Bursa,Turquía,Second Class,Shipping on time
+Women's Apparel,Puerto Rico,Golf,Pacific Asia,Murray Bridge,Australia,Second Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,Pacific Asia,Kartal,Turquía,Second Class,Shipping on time
+Women's Apparel,Puerto Rico,Golf,Pacific Asia,Ulan Bator,Mongolia,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,Pacific Asia,Estambul,Turquía,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,Pacific Asia,Raipur,India,Second Class,Late delivery
+Electronics,Puerto Rico,Footwear,USCA,Pasco,Estados Unidos,Second Class,Shipping on time
+Boxing & MMA,Puerto Rico,Footwear,USCA,Los Angeles,Estados Unidos,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,USCA,San Francisco,Estados Unidos,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,USCA,Overland Park,Estados Unidos,Second Class,Late delivery
+Cardio Equipment,Puerto Rico,Footwear,Africa,Ugep,Nigeria,Second Class,Shipping on time
+Shop By Sport,Puerto Rico,Golf,Africa,Kinshasa,República Democrática del Congo,Second Class,Late delivery
+Trade-In,Puerto Rico,Outdoors,Africa,Dakar,Senegal,Second Class,Late delivery
+Electronics,Puerto Rico,Outdoors,Africa,Casablanca,Marruecos,Second Class,Late delivery
+Cardio Equipment,Puerto Rico,Footwear,Europe,Dortmund,Alemania,Second Class,Late delivery
+Cardio Equipment,Puerto Rico,Footwear,Europe,Drancy,Francia,Second Class,Shipping on time
+Cardio Equipment,Puerto Rico,Footwear,Europe,Nantes,Francia,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,Europe,Groningen,Países Bajos,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,Europe,Gateshead,Reino Unido,Second Class,Shipping on time
+Cleats,Puerto Rico,Apparel,Europe,Eastbourne,Reino Unido,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,Europe,Hayange,Francia,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,Europe,Drancy,Francia,Second Class,Shipping on time
+Shop By Sport,Puerto Rico,Golf,Europe,Portsmouth,Reino Unido,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,Europe,Gelsenkirchen,Alemania,Second Class,Late delivery
+Trade-In,Puerto Rico,Outdoors,Europe,Nice,Francia,Second Class,Late delivery
+Cardio Equipment,Puerto Rico,Footwear,LATAM,Petapa,Guatemala,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,LATAM,Mejicanos,El Salvador,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,LATAM,David,Panamá,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,LATAM,Santo Domingo,República Dominicana,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,LATAM,Cabimas,Venezuela,Second Class,Late delivery
+Cleats,Puerto Rico,Apparel,LATAM,Dos Quebradas,Colombia,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Ilopango,El Salvador,Second Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,LATAM,Tegucigalpa,Honduras,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Juazeiro,Brasil,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Santo Domingo,República Dominicana,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Mexico City,México,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Tlaquepaque,México,Second Class,Shipping on time
+Women's Apparel,Puerto Rico,Golf,LATAM,Puebla,México,Second Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,LATAM,São Paulo,Brasil,Second Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Montevideo,Uruguay,Standard Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,LATAM,Buenos Aires,Argentina,Standard Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,LATAM,São Paulo,Brasil,Standard Class,Shipping on time
+Women's Apparel,Puerto Rico,Golf,LATAM,Barueri,Brasil,Standard Class,Advance shipping
+Women's Apparel,Puerto Rico,Golf,LATAM,Arapongas,Brasil,Standard Class,Late delivery
+Shop By Sport,Puerto Rico,Golf,LATAM,Camagüey,Cuba,Standard Class,Advance shipping
+Shop By Sport,Puerto Rico,Golf,LATAM,Las Tunas,Cuba,Standard Class,Advance shipping
+Women's Apparel,Puerto Rico,Golf,LATAM,Santo Domingo,República Dominicana,Standard Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Tepic,México,Standard Class,Shipping on time
+Shop By Sport,Puerto Rico,Golf,LATAM,San Miguelito,Panamá,Standard Class,Advance shipping
+Women's Apparel,Puerto Rico,Golf,LATAM,Ixtapaluca,México,Standard Class,Advance shipping
+Women's Apparel,Puerto Rico,Golf,LATAM,Maceió,Brasil,Standard Class,Advance shipping
+Shop By Sport,Puerto Rico,Golf,LATAM,David,Panamá,Standard Class,Shipping on time
+Women's Apparel,Puerto Rico,Golf,LATAM,Belo Horizonte,Brasil,Standard Class,Advance shipping
+Shop By Sport,Puerto Rico,Golf,LATAM,Santiago de Cuba,Cuba,Standard Class,Shipping on time
+Women's Apparel,Puerto Rico,Golf,LATAM,San Pedro Sula,Honduras,Standard Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Lima,Perú,Standard Class,Late delivery
+Women's Apparel,Puerto Rico,Golf,LATAM,Holguín,Cuba,Standard Class,Shipping on time
